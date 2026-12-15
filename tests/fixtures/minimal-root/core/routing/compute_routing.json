@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "primary_tier": "AGENT::CLOUD::*",
+  "providers": {
+    "cloud": {
+      "enabled": true
+    }
+  },
+  "role_routing": {
+    "orchestrator": "cloud",
+    "coder": "cloud",
+    "qa": "cloud"
+  }
+}
